@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 · 戳了个舌 (Tongue Poke)</title>
+  <style>
+:root { --accent: #E11D48; --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --border: #334155; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 24px 16px 48px; }
+.wrap { max-width: 780px; margin: 0 auto; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+.badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 22%, transparent); color: #e2e8f0; border: 1px solid var(--accent); margin-bottom: 8px; }
+h1 { margin: 4px 0 6px; font-size: 26px; line-height: 1.3; }
+.sub { color: var(--muted); font-size: 14px; margin: 0; }
+section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 18px; }
+h2 { margin: 0 0 10px; font-size: 18px; color: #f1f5f9; border-left: 3px solid var(--accent); padding-left: 10px; }
+p, li { color: #cbd5e1; font-size: 15px; }
+ul { padding-left: 20px; margin: 8px 0; }
+code { background: #0f172a; padding: 2px 6px; border-radius: 6px; font-size: 13px; color: #93c5fd; }
+a { color: #60a5fa; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.faq-q { font-weight: 600; color: #f8fafc; margin-top: 12px; }
+.faq-a { margin: 4px 0 0; color: #cbd5e1; }
+footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">隐私政策 / Privacy Policy</span>
+      <h1>戳了个舌</h1>
+      <p class="sub">Tongue Poke · Bundle ID: <code>com.jiaxin.tonguepoke</code> · 更新日期：2026-12-08</p>
+    </header>
+
+    <section>
+      <h2>应用简介</h2>
+      <p>《戳了个舌》是一款竖屏极速反应 1v1 对决游戏，支持单人挑战智能 AI、同屏双人分屏对战以及在线房间号联机对决。</p>
+    </section>
+
+    <section>
+      <h2>信息收集与使用说明</h2>
+      
+        <p><strong>《戳了个舌》（Tongue Poke）</strong>默认提供离线单人智能 AI 模式与同屏双人模式，所有本地战绩与设置均仅存储在您设备的本地存储（<code>localStorage</code>）中。</p>
+        <p>仅当您主动选择“在线房间联机”功能时，应用才会通过加密 WebSocket 协议（<code>wss://game.yuliukc.cn/ws</code>）连接中继服务器，用于在当前对局内实时同步房间号与双方出招指令。该中继服务：</p>
+        <ul>
+          <li>不要求注册账号、手机号、邮箱或实名信息；</li>
+          <li>不采集设备广告标识符（IDFA）、地理位置、通讯录或相册内容；</li>
+          <li>不对战局外保留可识别个人身份的日志，房间解散后临时状态即刻清除；</li>
+          <li>不含任何第三方广告 SDK 或行为追踪统计 SDK。</li>
+        </ul>
+        
+    </section>
+
+    <section>
+      <h2>儿童隐私保护</h2>
+      <p>本应用不针对儿童收集任何个人信息，不含社交聊天或诱导消费机制，适合各年龄段玩家在本地安全游玩。</p>
+    </section>
+
+    <section>
+      <h2>English Privacy Summary</h2>
+      <p>Tongue Poke is a portrait fast-reaction 1v1 duel featuring Smart AI, Same-Device 2P Split Mode, and optional Room-Code online play.</p>
+      
+        <p><strong>Tongue Poke</strong> works offline in Single-Player AI and Same-Device 2P modes, storing preferences and local match records solely on your device (<code>localStorage</code>).</p>
+        <p>Only when you actively choose Online Room Mode does the app open an encrypted WebSocket connection (<code>wss://game.yuliukc.cn/ws</code>) strictly to relay transient room codes and real-time duel inputs. No accounts, no tracking, no third-party ads, and no persistent personal data are collected.</p>
+        
+    </section>
+
+    <section>
+      <h2>联系我们 / Contact</h2>
+      <p>如您对本隐私政策有任何疑问，请通过电子邮件联系开发者 Jiaxin Tu：<a href="mailto:curry20260101@gmail.com">curry20260101@gmail.com</a></p>
+      <p>技术支持页面：<a href="https://curry202504.github.io/apps/tonguepoke/support.html">https://curry202504.github.io/apps/tonguepoke/support.html</a></p>
+    </section>
+
+    <footer>&copy; 2026 Jiaxin Tu · Tongue Poke (com.jiaxin.tonguepoke)</footer>
+  </div>
+</body>
+</html>
